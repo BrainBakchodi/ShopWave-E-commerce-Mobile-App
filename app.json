@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "ShopWave",
+    "slug": "shopwave-advanced-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "ShopWave uses your location to show your current delivery area.",
+        "NSPhotoLibraryUsageDescription": "ShopWave lets you choose a profile or product image from your library.",
+        "NSCameraUsageDescription": "ShopWave can use the camera to take a profile image."
+      }
+    },
+    "android": {
+      "package": "com.example.shopwave",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "CAMERA",
+        "READ_MEDIA_IMAGES",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow ShopWave to select a profile image.",
+          "cameraPermission": "Allow ShopWave to take a profile image.",
+          "microphonePermission": false
+        }
+      ],
+      "expo-notifications"
+    ]
+  }
+}
